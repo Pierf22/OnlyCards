@@ -1,55 +1,96 @@
-# 🃏OnlyCards🃏
-La traccia è disponibile qua: [Traccia Progetto Enterprise Applications](https://github.com/matte18it/OnlyCards/blob/main/EA%20-%20Progetto%20formativo%202023_2024.pdf)
-
-L'app Android e il sito web per la compravendita di prodotti offrono un marketplace completo in cui gli utenti possono acquistare e vendere vari tipi di prodotti (carte, buste di espansione, ecc.). La piattaforma permette di esplorare i prodotti disponibili, visualizzarne i dettagli e procedere direttamente all’acquisto. I tipi di utenti disponibili sulla piattaforma sono i seguenti:
-<ul>
-  <li>
-    <strong>Admin</strong>: ha accesso a un pannello di amministrazione per la gestione completa della piattaforma. Può aggiungere, modificare e rimuovere prodotti, monitorare e modificare ordini, gestire i dati degli utenti e risolvere eventuali problemi.
-  </li>
-  <li>
-    <strong>Utente Registrato (Acquirente e Venditore)</strong>: ogni utente registrato assume automaticamente il doppio ruolo di acquirente e venditore, senza la necessità di cambiare profilo. Questo permette agli utenti di acquistare prodotti messi in vendita da altri e, contemporaneamente, di vendere i propri sul marketplace.
-  </li>
-</ul>
-
-Le funzionalità principali della piattaforma includono:
-<ul>
-  <li>
-    <strong>Wishlist Pubbliche e Private</strong>: gli utenti possono creare wishlist di prodotti desiderati, impostandole come pubbliche o private. Ogni wishlist può essere condivisa tramite link, consentendo anche agli utenti non registrati di visualizzarle, e può essere condivisa con un singolo utente o con un gruppo di utenti.
-  <li>
-    <strong>Carrello e Checkout</strong>: gli utenti possono aggiungere prodotti al carrello e completare il processo di checkout con pagamenti sicuri.
-  </li>
-  <li>
-    <strong>Gestione degli Ordini</strong>: ogni utente può monitorare lo stato dei propri ordini di acquisto e, come venditore, visualizzare gli ordini di vendita. L’admin ha accesso completo a tutti gli ordini per interventi o verifiche necessarie.
-  </li>
-</ul>
-
-L'app Android è progettata in Kotlin con Jetpack Compose, offrendo un'interfaccia moderna e reattiva. Il sito web, sviluppato con Angular, è progettato per adattarsi a diversi dispositivi, consentendo agli utenti di navigare, acquistare e gestire i propri prodotti in modo semplice e intuitivo. Il backend è basato su un sistema di autenticazione e gestione dati realizzato con Spring Boot, garantendo un'esperienza utente fluida e sicura.
-
-# 📼 Demo Video 📼
-Guarda la demo del sito web di OnlyCards per scoprire come gli utenti possono esplorare il marketplace, cercare prodotti, aggiungerli alla wishlist e completare gli acquisti. Il sito è ottimizzato per offrire un’esperienza intuitiva su vari dispositivi, permettendo una navigazione fluida tra le funzionalità della piattaforma.
 <div align="center">
-  <a href="https://www.youtube.com/watch?v=eSI8P3kFCMo">
-    <img src="https://img.youtube.com/vi/eSI8P3kFCMo/0.jpg" alt="Guarda il video su YouTube" width="600">
-  </a>
+
+<img src="assets/banner.jpg" alt="OnlyCards" width="100%">
+
+# 🃏 OnlyCards
+
+**A full-stack marketplace for buying and selling collectible cards, available as an Android app and a web application, backed by a secure Spring Boot service.**
+
+<p>
+  <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white">
+  <img alt="Jetpack Compose" src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white">
+  <img alt="Angular" src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white">
+  <img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white">
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
+  <img alt="Grade 30/30" src="https://img.shields.io/badge/Grade-30%2F30-FFB000?style=for-the-badge">
+</p>
+
 </div>
 
-<br>
-Guarda la demo dell'app Android di OnlyCards, progettata in Kotlin con Jetpack Compose. L'app offre un'interfaccia moderna e reattiva che consente agli utenti di navigare nel marketplace, aggiungere prodotti al carrello, gestire wishlist e seguire il processo di checkout in modo semplice e veloce, tutto dal proprio dispositivo mobile.
-<div align="center">
-  <a href="https://youtu.be/umu2lZ5qsTo">
-    <img src="https://img.youtube.com/vi/umu2lZ5qsTo/0.jpg" alt="Guarda il video su YouTube" width="600">
-  </a>
-</div>
+## 📖 Overview
 
-# 💾 Database 💾
-![Modello ER](https://github.com/matte18it/OnlyCards/blob/main/ModelloER.png)
-Il database è configurato in un container Docker. Per creare il container, basta scaricare tutti i file presenti nella cartella "Database", posizionarli in una cartella, aprire un terminale all'interno di quella cartella ed eseguire il seguente comando: <strong>`docker compose up --build -d`</strong>. Il database sarà quindi popolato e pronto all'uso!
+**OnlyCards** is a complete marketplace where users can buy and sell different kinds of products (cards, expansion
+packs and more). The platform lets users browse the available products, inspect their details and buy them directly.
+Every registered user is both a **buyer and a seller** at the same time, with no need to switch profiles.
 
-# ❗️DISCLAIMER❗️
-Questo progetto, valutato con voto 30/30, è stato sviluppato come parte del corso "Enterprise Applications" presso il Dipartimento di Matematica e Informatica (DeMaCS) dell'Università della Calabria. Essendo un lavoro universitario, potrebbe contenere qualche errore o imprecisione. Accogliamo con piacere qualsiasi feedback e suggerimento per migliorare! Il progetto è stato sviluppato dagli studenti:
-<ul>
-  <li>Matteo Canino</li>
-  <li>Pierfrancesco Napoli</li>
-  <li>Alessio Sturniolo</li>
-  <li>Francesco Morrone</li>
-</ul>
+## 👤 User Roles
+
+| Role | Capabilities |
+|---|---|
+| **Admin** | A full administration panel: add, edit and remove products, monitor and update orders, manage user data and resolve issues |
+| **Registered user** | Automatically both buyer and seller: can purchase products listed by others and, at the same time, sell their own on the marketplace |
+
+## ✨ Key Features
+
+- 📝 **Public and private wishlists**: create wishlists of desired products, keep them private or make them public,
+  share them through a link (even with non-registered users) with a single person or a group
+- 🛒 **Cart and checkout**: add products to the cart and complete the purchase through a secure checkout
+- 📦 **Order management**: buyers track the status of their purchases, sellers review their sales, and the admin has
+  full access to every order for any verification or intervention
+
+## 🧰 Tech Stack
+
+| Layer | Technologies |
+|---|---|
+| Android app | Kotlin, Jetpack Compose |
+| Web client | Angular, TypeScript |
+| Backend | Spring Boot (Java), authentication and data management |
+| Database | Containerised with Docker Compose |
+
+The **Android app** is written in Kotlin with Jetpack Compose for a modern, reactive interface. The **web client** is
+built with Angular and adapts to different devices. The **backend** is a Spring Boot service that handles authentication
+and data management, for a smooth and secure experience across both clients.
+
+## 🎬 Demo
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://www.youtube.com/watch?v=eSI8P3kFCMo" target="_blank">
+        <img src="https://img.youtube.com/vi/eSI8P3kFCMo/hqdefault.jpg" width="100%" alt="Web app demo"/>
+      </a>
+      <sub><b>Web application demo</b></sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://youtu.be/umu2lZ5qsTo" target="_blank">
+        <img src="https://img.youtube.com/vi/umu2lZ5qsTo/hqdefault.jpg" width="100%" alt="Android app demo"/>
+      </a>
+      <sub><b>Android application demo</b></sub>
+    </td>
+  </tr>
+</table>
+
+## 💾 Database
+
+<p align="center">
+  <img src="ModelloER.png" width="85%" alt="Entity-Relationship model"/>
+</p>
+
+The database runs in a Docker container. To build it, place the files from the `Database` folder into a directory,
+open a terminal there and run:
+
+```bash
+docker compose up --build -d
+```
+
+The database will be populated and ready to use.
+
+## 👥 Team
+
+Developed for the **Enterprise Applications** course at the Department of Mathematics and Computer Science (DeMaCS),
+University of Calabria, and graded **30/30**.
+
+- Matteo Canino
+- Pierfrancesco Napoli ([@Pierf22](https://github.com/Pierf22))
+- Alessio Sturniolo
+- Francesco Morrone
